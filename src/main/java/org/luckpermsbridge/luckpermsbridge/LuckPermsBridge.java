@@ -18,9 +18,7 @@ public final class LuckPermsBridge extends JavaPlugin {
             return;
         }
 
-        // LuckPerms event listener'ı kaydet
         api.getEventBus().subscribe(this, NodeAddEvent.class, event -> {
-            // Bukkit event'ı tetikle
             Bukkit.getScheduler().runTask(this, () -> {
                 Bukkit.getPluginManager().callEvent(new LuckPermsNodeAddBukkitEvent(event));
             });
