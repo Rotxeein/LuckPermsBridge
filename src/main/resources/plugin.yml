@@ -1,0 +1,7 @@
+name: LuckPermsBridge
+main: org.luckpermsbridge.luckpermsbridge.LuckPermsBridge
+version: 1.0
+api-version: 1.21
+depend: [LuckPerms]
+author: Ahmet
+description: LuckPerms NodeAddEvent için Skript uyumlu köprü eklentisi.
