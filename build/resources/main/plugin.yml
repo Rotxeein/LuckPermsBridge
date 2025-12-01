@@ -1,7 +1,8 @@
 name: LuckPermsBridge
 main: org.luckpermsbridge.luckpermsbridge.LuckPermsBridge
-version: 1.0
+version: 2.0
 api-version: 1.21
 depend: [LuckPerms]
-author: Ahmet
-description: LuckPerms NodeAddEvent için Skript uyumlu köprü eklentisi.
+discord: dic00
+author: Rotxeein
+description: Bridge plugin for LuckPerms NodeAddEvent, NodeRemoveEvent and NodeMutateEvent.
